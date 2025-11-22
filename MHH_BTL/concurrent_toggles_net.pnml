@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml>
+  <net id="concurrent_toggles_net" type="http://www.pnml.org/version-2009/std/ptnet">
+    <page id="p1">
+      <name><text>12 Concurrent Toggles (24 Places, 4096 States)</text></name>
+      
+      <place id="p0_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p0_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t0_on"/><transition id="t0_off"/>
+      <arc id="a0_on" source="p0_off" target="t0_on"/><arc id="a0_on_post" source="t0_on" target="p0_on"/>
+      <arc id="a0_off" source="p0_on" target="t0_off"/><arc id="a0_off_post" source="t0_off" target="p0_off"/>
+      
+      <place id="p1_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p1_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t1_on"/><transition id="t1_off"/>
+      <arc id="a1_on" source="p1_off" target="t1_on"/><arc id="a1_on_post" source="t1_on" target="p1_on"/>
+      <arc id="a1_off" source="p1_on" target="t1_off"/><arc id="a1_off_post" source="t1_off" target="p1_off"/>
+      
+      <place id="p2_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p2_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t2_on"/><transition id="t2_off"/>
+      <arc id="a2_on" source="p2_off" target="t2_on"/><arc id="a2_on_post" source="t2_on" target="p2_on"/>
+      <arc id="a2_off" source="p2_on" target="t2_off"/><arc id="a2_off_post" source="t2_off" target="p2_off"/>
+      
+      <place id="p3_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p3_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t3_on"/><transition id="t3_off"/>
+      <arc id="a3_on" source="p3_off" target="t3_on"/><arc id="a3_on_post" source="t3_on" target="p3_on"/>
+      <arc id="a3_off" source="p3_on" target="t3_off"/><arc id="a3_off_post" source="t3_off" target="p3_off"/>
+      
+      <place id="p4_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p4_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t4_on"/><transition id="t4_off"/>
+      <arc id="a4_on" source="p4_off" target="t4_on"/><arc id="a4_on_post" source="t4_on" target="p4_on"/>
+      <arc id="a4_off" source="p4_on" target="t4_off"/><arc id="a4_off_post" source="t4_off" target="p4_off"/>
+      
+      <place id="p5_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p5_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t5_on"/><transition id="t5_off"/>
+      <arc id="a5_on" source="p5_off" target="t5_on"/><arc id="a5_on_post" source="t5_on" target="p5_on"/>
+      <arc id="a5_off" source="p5_on" target="t5_off"/><arc id="a5_off_post" source="t5_off" target="p5_off"/>
+      
+      <place id="p6_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p6_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t6_on"/><transition id="t6_off"/>
+      <arc id="a6_on" source="p6_off" target="t6_on"/><arc id="a6_on_post" source="t6_on" target="p6_on"/>
+      <arc id="a6_off" source="p6_on" target="t6_off"/><arc id="a6_off_post" source="t6_off" target="p6_off"/>
+      
+      <place id="p7_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p7_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t7_on"/><transition id="t7_off"/>
+      <arc id="a7_on" source="p7_off" target="t7_on"/><arc id="a7_on_post" source="t7_on" target="p7_on"/>
+      <arc id="a7_off" source="p7_on" target="t7_off"/><arc id="a7_off_post" source="t7_off" target="p7_off"/>
+
+      <place id="p8_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p8_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t8_on"/><transition id="t8_off"/>
+      <arc id="a8_on" source="p8_off" target="t8_on"/><arc id="a8_on_post" source="t8_on" target="p8_on"/>
+      <arc id="a8_off" source="p8_on" target="t8_off"/><arc id="a8_off_post" source="t8_off" target="p8_off"/>
+      
+      <place id="p9_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p9_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t9_on"/><transition id="t9_off"/>
+      <arc id="a9_on" source="p9_off" target="t9_on"/><arc id="a9_on_post" source="t9_on" target="p9_on"/>
+      <arc id="a9_off" source="p9_on" target="t9_off"/><arc id="a9_off_post" source="t9_off" target="p9_off"/>
+      
+      <place id="p10_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p10_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t10_on"/><transition id="t10_off"/>
+      <arc id="a10_on" source="p10_off" target="t10_on"/><arc id="a10_on_post" source="t10_on" target="p10_on"/>
+      <arc id="a10_off" source="p10_on" target="t10_off"/><arc id="a10_off_post" source="t10_off" target="p10_off"/>
+      
+      <place id="p11_off"><initialMarking><text>1</text></initialMarking></place>
+      <place id="p11_on"><initialMarking><text>0</text></initialMarking></place>
+      <transition id="t11_on"/><transition id="t11_off"/>
+      <arc id="a11_on" source="p11_off" target="t11_on"/><arc id="a11_on_post" source="t11_on" target="p11_on"/>
+      <arc id="a11_off" source="p11_on" target="t11_off"/><arc id="a11_off_post" source="t11_off" target="p11_off"/>
+      
+    </page>
+  </net>
+</pnml>

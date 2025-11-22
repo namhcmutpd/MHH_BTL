@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml>
+  <net id="concurrency_net" type="http://www.pnml.org/version-2009/std/ptnet">
+    <page id="p1">
+      <name><text>Fork-Join Concurrency Test</text></name>
+      
+      <place id="P_start">
+        <name><text>Start</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="P_A_run">
+        <name><text>Process A Running</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+      <place id="P_B_run">
+        <name><text>Process B Running</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+      <place id="P_A_done">
+        <name><text>Process A Done</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+      <place id="P_B_done">
+        <name><text>Process B Done</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+      <place id="P_end">
+        <name><text>End</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+
+      <transition id="T_fork">
+        <name><text>Fork</text></name>
+      </transition>
+      <transition id="T_A">
+        <name><text>Do A</text></name>
+      </transition>
+      <transition id="T_B">
+        <name><text>Do B</text></name>
+      </transition>
+      <transition id="T_join">
+        <name><text>Join</text></name>
+      </transition>
+      
+      <arc id="a1" source="P_start" target="T_fork"/>
+      <arc id="a2" source="T_fork" target="P_A_run"/>
+      <arc id="a3" source="T_fork" target="P_B_run"/>
+      
+      <arc id="a4" source="P_A_run" target="T_A"/>
+      <arc id="a5" source="T_A" target="P_A_done"/>
+      <arc id="a6" source="P_B_run" target="T_B"/>
+      <arc id="a7" source="T_B" target="P_B_done"/>
+      
+      <arc id="a8" source="P_A_done" target="T_join"/>
+      <arc id="a9" source="P_B_done" target="T_join"/>
+      <arc id="a10" source="T_join" target="P_end"/>
+      
+    </page>
+  </net>
+</pnml>

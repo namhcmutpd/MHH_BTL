@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml xmlns="http://www.pnml.org/version-2009/std/ptnet">
+  <net id="kitchen_sink_net" type="http://www.pnml.org/version-2009/std/ptnet">
+    <name>
+      <text>Kitchen Sink - Parser Stress Test</text>
+    </name>
+    
+    <page id="page_1">
+      <name><text>Producer Page</text></name>
+      
+      <arc id="a_produce" source="t_produce" target="p_buffer">
+        <name><text>Add to buffer</text></name>
+        <inscription><text>1</text></inscription>
+      </arc>
+      
+      <place id="p_producer_ready">
+        <name><text>Producer Ready</text></name>
+        <initialMarking><text>1</text></initialMarking>
+        <graphics>
+          <position x="100" y="100" />
+        </graphics>
+      </place>
+      
+      <transition id="t_produce">
+        <name><text>Produce Item</text></name>
+        <toolSpecific tool="MyTool" version="1.2">
+          <color>blue</color>
+        </toolSpecific>
+      </transition>
+      
+      <arc id="a_ready_to_produce" source="p_producer_ready" target="t_produce" />
+      <arc id="a_produce_to_ready" source="t_produce" target="p_producer_ready" />
+      
+      <place id="p_unused">
+        <name><text>Unused Place</text></name>
+      </place>
+      
+    </page>
+    
+    <page id="page_2">
+      <name><text>Consumer Page</text></name>
+      
+      <place id="p_buffer">
+        <name><text>Buffer (shared)</text></name>
+        </place>
+      
+      <transition id="t_consume">
+        <name><text>Consume Item</text></name>
+      </transition>
+      
+      <arc id="a_consume" source="p_buffer" target="t_consume" />
+      
+      <arc id="a_limit_check" source="p_limit_block" target="t_produce" type="inhibitor">
+         <name><text>Check limit (inhibitor)</text></name>
+      </arc>
+      
+      <place id="p_limit_block">
+         <name><text>Limit Block</text></name>
+         <initialMarking><text>0</text></initialMarking>
+      </place>
+      
+    </page>
+  </net>
+</pnml>

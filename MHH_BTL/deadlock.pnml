@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml>
+  <net id="deadlock_net" type="http://www.pnml.org/version-2009/std/ptnet">
+    <page id="p1">
+      <name><text>Circular Wait Deadlock Test</text></name>
+      
+      <place id="P1_start">
+        <name><text>P1 Start</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="P2_start">
+        <name><text>P2 Start</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="Res_A">
+        <name><text>Resource A</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="Res_B">
+        <name><text>Resource B</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="P1_has_A">
+        <name><text>P1 Has A (needs B)</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+      <place id="P2_has_B">
+        <name><text>P2 Has B (needs A)</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+      <place id="P1_done">
+        <name><text>P1 Done</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+      <place id="P2_done">
+        <name><text>P2 Done</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+
+      <transition id="T1_get_A">
+        <name><text>P1 Gets A</text></name>
+      </transition>
+      
+      <transition id="T2_get_B">
+        <name><text>P2 Gets B</text></name>
+      </transition> <transition id="T1_get_B">
+        <name><text>P1 Gets B (Finishes)</text></name>
+      </transition>
+      <transition id="T2_get_A">
+        <name><text>P2 Gets A (Finishes)</text></name>
+      </transition>
+      
+      <arc id="a1" source="P1_start" target="T1_get_A"/>
+      <arc id="a2" source="Res_A" target="T1_get_A"/>
+      <arc id="a3" source="T1_get_A" target="P1_has_A"/>
+      
+      <arc id="a4" source="P1_has_A" target="T1_get_B"/>
+      <arc id="a5" source="Res_B" target="T1_get_B"/>
+      <arc id="a6" source="T1_get_B" target="P1_done"/>
+      
+      <arc id="a7" source="P2_start" target="T2_get_B"/>
+      <arc id="a8" source="Res_B" target="T2_get_B"/>
+      <arc id="a9" source="T2_get_B" target="P2_has_B"/>
+      
+      <arc id="a10" source="P2_has_B" target="T2_get_A"/>
+      <arc id="a11" source="Res_A" target="T2_get_A"/>
+      <arc id="a12" source="T2_get_A" target="P2_done"/>
+      
+    </page>
+  </net>
+</pnml>

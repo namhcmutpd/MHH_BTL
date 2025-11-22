@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml>
+  <net id="mutex_net" type="http://www.pnml.org/version-2009/std/ptnet">
+    <page id="p1">
+      <place id="P1_wait">
+        <name><text>P1 Waiting</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="P1_use">
+        <name><text>P1 Using</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+      <place id="P2_wait">
+        <name><text>P2 Waiting</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="P2_use">
+        <name><text>P2 Using</text></name>
+        <initialMarking><text>0</text></initialMarking>
+      </place>
+      <place id="Resource_free">
+        <name><text>Resource Free</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+
+      <transition id="T1_get">
+        <name><text>T1 Get Resource</text></name>
+      </transition>
+      <transition id="T1_release">
+        <name><text>T1 Release Resource</text></name>
+      </transition>
+      <transition id="T2_get">
+        <name><text>T2 Get Resource</text></name>
+      </transition>
+      <transition id="T2_release">
+        <name><text>T2 Release Resource</text></name>
+      </transition>
+
+      <arc id="a1" source="P1_wait" target="T1_get"/>
+      <arc id="a2" source="Resource_free" target="T1_get"/>
+      <arc id="a3" source="T1_get" target="P1_use"/>
+      <arc id="a4" source="P1_use" target="T1_release"/>
+      <arc id="a5" source="T1_release" target="P1_wait"/>
+      <arc id="a6" source="T1_release" target="Resource_free"/>
+      
+      <arc id="a7" source="P2_wait" target="T2_get"/>
+      <arc id="a8" source="Resource_free" target="T2_get"/>
+      <arc id="a9" source="T2_get" target="P2_use"/>
+      <arc id="a10" source="P2_use" target="T2_release"/>
+      <arc id="a11" source="T2_release" target="P2_wait"/>
+      <arc id="a12" source="T2_release" target="Resource_free"/>
+
+    </page>
+  </net>
+</pnml>

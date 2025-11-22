@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml>
+  <net id="net_toggles_20" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>20 Concurrent Toggles Net</text>
+    </name>
+    <page id="page1">
+      <place id="P_on_0"><name><text>P_on_0</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_0"><name><text>P_off_0</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_0"><name><text>T_on_0</text></name></transition>
+      <transition id="T_off_0"><name><text>T_off_0</text></name></transition>
+      <arc id="a_on_in_0" source="P_off_0" target="T_on_0"></arc>
+      <arc id="a_on_out_0" source="T_on_0" target="P_on_0"></arc>
+      <arc id="a_off_in_0" source="P_on_0" target="T_off_0"></arc>
+      <arc id="a_off_out_0" source="T_off_0" target="P_off_0"></arc>
+      <place id="P_on_1"><name><text>P_on_1</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_1"><name><text>P_off_1</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_1"><name><text>T_on_1</text></name></transition>
+      <transition id="T_off_1"><name><text>T_off_1</text></name></transition>
+      <arc id="a_on_in_1" source="P_off_1" target="T_on_1"></arc>
+      <arc id="a_on_out_1" source="T_on_1" target="P_on_1"></arc>
+      <arc id="a_off_in_1" source="P_on_1" target="T_off_1"></arc>
+      <arc id="a_off_out_1" source="T_off_1" target="P_off_1"></arc>
+      <place id="P_on_2"><name><text>P_on_2</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_2"><name><text>P_off_2</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_2"><name><text>T_on_2</text></name></transition>
+      <transition id="T_off_2"><name><text>T_off_2</text></name></transition>
+      <arc id="a_on_in_2" source="P_off_2" target="T_on_2"></arc>
+      <arc id="a_on_out_2" source="T_on_2" target="P_on_2"></arc>
+      <arc id="a_off_in_2" source="P_on_2" target="T_off_2"></arc>
+      <arc id="a_off_out_2" source="T_off_2" target="P_off_2"></arc>
+      <place id="P_on_3"><name><text>P_on_3</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_3"><name><text>P_off_3</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_3"><name><text>T_on_3</text></name></transition>
+      <transition id="T_off_3"><name><text>T_off_3</text></name></transition>
+      <arc id="a_on_in_3" source="P_off_3" target="T_on_3"></arc>
+      <arc id="a_on_out_3" source="T_on_3" target="P_on_3"></arc>
+      <arc id="a_off_in_3" source="P_on_3" target="T_off_3"></arc>
+      <arc id="a_off_out_3" source="T_off_3" target="P_off_3"></arc>
+      <place id="P_on_4"><name><text>P_on_4</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_4"><name><text>P_off_4</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_4"><name><text>T_on_4</text></name></transition>
+      <transition id="T_off_4"><name><text>T_off_4</text></name></transition>
+      <arc id="a_on_in_4" source="P_off_4" target="T_on_4"></arc>
+      <arc id="a_on_out_4" source="T_on_4" target="P_on_4"></arc>
+      <arc id="a_off_in_4" source="P_on_4" target="T_off_4"></arc>
+      <arc id="a_off_out_4" source="T_off_4" target="P_off_4"></arc>
+      <place id="P_on_5"><name><text>P_on_5</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_5"><name><text>P_off_5</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_5"><name><text>T_on_5</text></name></transition>
+      <transition id="T_off_5"><name><text>T_off_5</text></name></transition>
+      <arc id="a_on_in_5" source="P_off_5" target="T_on_5"></arc>
+      <arc id="a_on_out_5" source="T_on_5" target="P_on_5"></arc>
+      <arc id="a_off_in_5" source="P_on_5" target="T_off_5"></arc>
+      <arc id="a_off_out_5" source="T_off_5" target="P_off_5"></arc>
+      <place id="P_on_6"><name><text>P_on_6</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_6"><name><text>P_off_6</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_6"><name><text>T_on_6</text></name></transition>
+      <transition id="T_off_6"><name><text>T_off_6</text></name></transition>
+      <arc id="a_on_in_6" source="P_off_6" target="T_on_6"></arc>
+      <arc id="a_on_out_6" source="T_on_6" target="P_on_6"></arc>
+      <arc id="a_off_in_6" source="P_on_6" target="T_off_6"></arc>
+      <arc id="a_off_out_6" source="T_off_6" target="P_off_6"></arc>
+      <place id="P_on_7"><name><text>P_on_7</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_7"><name><text>P_off_7</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_7"><name><text>T_on_7</text></name></transition>
+      <transition id="T_off_7"><name><text>T_off_7</text></name></transition>
+      <arc id="a_on_in_7" source="P_off_7" target="T_on_7"></arc>
+      <arc id="a_on_out_7" source="T_on_7" target="P_on_7"></arc>
+      <arc id="a_off_in_7" source="P_on_7" target="T_off_7"></arc>
+      <arc id="a_off_out_7" source="T_off_7" target="P_off_7"></arc>
+      <place id="P_on_8"><name><text>P_on_8</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_8"><name><text>P_off_8</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_8"><name><text>T_on_8</text></name></transition>
+      <transition id="T_off_8"><name><text>T_off_8</text></name></transition>
+      <arc id="a_on_in_8" source="P_off_8" target="T_on_8"></arc>
+      <arc id="a_on_out_8" source="T_on_8" target="P_on_8"></arc>
+      <arc id="a_off_in_8" source="P_on_8" target="T_off_8"></arc>
+      <arc id="a_off_out_8" source="T_off_8" target="P_off_8"></arc>
+      <place id="P_on_9"><name><text>P_on_9</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_9"><name><text>P_off_9</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_9"><name><text>T_on_9</text></name></transition>
+      <transition id="T_off_9"><name><text>T_off_9</text></name></transition>
+      <arc id="a_on_in_9" source="P_off_9" target="T_on_9"></arc>
+      <arc id="a_on_out_9" source="T_on_9" target="P_on_9"></arc>
+      <arc id="a_off_in_9" source="P_on_9" target="T_off_9"></arc>
+      <arc id="a_off_out_9" source="T_off_9" target="P_off_9"></arc>
+      <place id="P_on_10"><name><text>P_on_10</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_10"><name><text>P_off_10</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_10"><name><text>T_on_10</text></name></transition>
+      <transition id="T_off_10"><name><text>T_off_10</text></name></transition>
+      <arc id="a_on_in_10" source="P_off_10" target="T_on_10"></arc>
+      <arc id="a_on_out_10" source="T_on_10" target="P_on_10"></arc>
+      <arc id="a_off_in_10" source="P_on_10" target="T_off_10"></arc>
+      <arc id="a_off_out_10" source="T_off_10" target="P_off_10"></arc>
+      <place id="P_on_11"><name><text>P_on_11</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_11"><name><text>P_off_11</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_11"><name><text>T_on_11</text></name></transition>
+      <transition id="T_off_11"><name><text>T_off_11</text></name></transition>
+      <arc id="a_on_in_11" source="P_off_11" target="T_on_11"></arc>
+      <arc id="a_on_out_11" source="T_on_11" target="P_on_11"></arc>
+      <arc id="a_off_in_11" source="P_on_11" target="T_off_11"></arc>
+      <arc id="a_off_out_11" source="T_off_11" target="P_off_11"></arc>
+      <place id="P_on_12"><name><text>P_on_12</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_12"><name><text>P_off_12</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_12"><name><text>T_on_12</text></name></transition>
+      <transition id="T_off_12"><name><text>T_off_12</text></name></transition>
+      <arc id="a_on_in_12" source="P_off_12" target="T_on_12"></arc>
+      <arc id="a_on_out_12" source="T_on_12" target="P_on_12"></arc>
+      <arc id="a_off_in_12" source="P_on_12" target="T_off_12"></arc>
+      <arc id="a_off_out_12" source="T_off_12" target="P_off_12"></arc>
+      <place id="P_on_13"><name><text>P_on_13</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_13"><name><text>P_off_13</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_13"><name><text>T_on_13</text></name></transition>
+      <transition id="T_off_13"><name><text>T_off_13</text></name></transition>
+      <arc id="a_on_in_13" source="P_off_13" target="T_on_13"></arc>
+      <arc id="a_on_out_13" source="T_on_13" target="P_on_13"></arc>
+      <arc id="a_off_in_13" source="P_on_13" target="T_off_13"></arc>
+      <arc id="a_off_out_13" source="T_off_13" target="P_off_13"></arc>
+      <place id="P_on_14"><name><text>P_on_14</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_14"><name><text>P_off_14</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_14"><name><text>T_on_14</text></name></transition>
+      <transition id="T_off_14"><name><text>T_off_14</text></name></transition>
+      <arc id="a_on_in_14" source="P_off_14" target="T_on_14"></arc>
+      <arc id="a_on_out_14" source="T_on_14" target="P_on_14"></arc>
+      <arc id="a_off_in_14" source="P_on_14" target="T_off_14"></arc>
+      <arc id="a_off_out_14" source="T_off_14" target="P_off_14"></arc>
+      <place id="P_on_15"><name><text>P_on_15</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_15"><name><text>P_off_15</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_15"><name><text>T_on_15</text></name></transition>
+      <transition id="T_off_15"><name><text>T_off_15</text></name></transition>
+      <arc id="a_on_in_15" source="P_off_15" target="T_on_15"></arc>
+      <arc id="a_on_out_15" source="T_on_15" target="P_on_15"></arc>
+      <arc id="a_off_in_15" source="P_on_15" target="T_off_15"></arc>
+      <arc id="a_off_out_15" source="T_off_15" target="P_off_15"></arc>
+      <place id="P_on_16"><name><text>P_on_16</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_16"><name><text>P_off_16</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_16"><name><text>T_on_16</text></name></transition>
+      <transition id="T_off_16"><name><text>T_off_16</text></name></transition>
+      <arc id="a_on_in_16" source="P_off_16" target="T_on_16"></arc>
+      <arc id="a_on_out_16" source="T_on_16" target="P_on_16"></arc>
+      <arc id="a_off_in_16" source="P_on_16" target="T_off_16"></arc>
+      <arc id="a_off_out_16" source="T_off_16" target="P_off_16"></arc>
+      <place id="P_on_17"><name><text>P_on_17</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_17"><name><text>P_off_17</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_17"><name><text>T_on_17</text></name></transition>
+      <transition id="T_off_17"><name><text>T_off_17</text></name></transition>
+      <arc id="a_on_in_17" source="P_off_17" target="T_on_17"></arc>
+      <arc id="a_on_out_17" source="T_on_17" target="P_on_17"></arc>
+      <arc id="a_off_in_17" source="P_on_17" target="T_off_17"></arc>
+      <arc id="a_off_out_17" source="T_off_17" target="P_off_17"></arc>
+      <place id="P_on_18"><name><text>P_on_18</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_18"><name><text>P_off_18</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_18"><name><text>T_on_18</text></name></transition>
+      <transition id="T_off_18"><name><text>T_off_18</text></name></transition>
+      <arc id="a_on_in_18" source="P_off_18" target="T_on_18"></arc>
+      <arc id="a_on_out_18" source="T_on_18" target="P_on_18"></arc>
+      <arc id="a_off_in_18" source="P_on_18" target="T_off_18"></arc>
+      <arc id="a_off_out_18" source="T_off_18" target="P_off_18"></arc>
+      <place id="P_on_19"><name><text>P_on_19</text></name><initialMarking><text>0</text></initialMarking></place>
+      <place id="P_off_19"><name><text>P_off_19</text></name><initialMarking><text>1</text></initialMarking></place>
+      <transition id="T_on_19"><name><text>T_on_19</text></name></transition>
+      <transition id="T_off_19"><name><text>T_off_19</text></name></transition>
+      <arc id="a_on_in_19" source="P_off_19" target="T_on_19"></arc>
+      <arc id="a_on_out_19" source="T_on_19" target="P_on_19"></arc>
+      <arc id="a_off_in_19" source="P_on_19" target="T_off_19"></arc>
+      <arc id="a_off_out_19" source="T_off_19" target="P_off_19"></arc>
+    </page>
+  </net>
+</pnml>
